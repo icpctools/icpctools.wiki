@@ -1,4 +1,4 @@
-Issues noted at NAC 22 - these may be crossed off here as fixed or separate issues are opened:
+Issues noted at NAC 22 - these may be crossed off here as fixed or issues are opened:
 
 ## Pres Admin
 
