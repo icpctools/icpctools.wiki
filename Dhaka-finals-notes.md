@@ -20,6 +20,7 @@ Presentations
 - Check text helper resizing/fit to width.
 - Apache Batik won't load the {sw} emoji.
 - Not resetting after the contest hash changes.
+- Graphics animation format.
 
 Presentation Admin
 - Thumbnails not working... sometimes.
