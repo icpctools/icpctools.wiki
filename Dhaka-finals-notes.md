@@ -21,6 +21,8 @@ Presentations
 - Apache Batik won't load the {sw} emoji.
 - Not resetting after the contest hash changes.
 - Graphics animation format.
+- Team intro world map - ability to type in a team id.
+- Team intro - skip empty groups.
 
 Presentation Admin
 - Thumbnails not working... sometimes.
