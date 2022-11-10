@@ -36,3 +36,6 @@ Coach view
 
 Resolver
 - Event feed with file references that weren't on disk; these weren't cleaned up.
+
+Award Util
+- Remove group award names.
