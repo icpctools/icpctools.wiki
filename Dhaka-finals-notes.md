@@ -1,12 +1,9 @@
 CDS
-- "Disconnecting client with existing uid" listed lots of time in logs.
-- If cdsConfig.xml is corrupt, there's no web UI.
 - Should do shared streaming downloads, similar to how we do reaction videos.
 - Events where there is no change when connecting to DOMjudge.
 - Idea: test webcams and desktop in background and dynamically add to feed with correct mime type.
 - Would be nice for countdown pause time to show up on all CDSs.
 - CDS button to download latest builds of each tool and put in /present.
-- Award compare - arrays like team_ids doesn't work.
 - Video streams not cut off at freeze.
 - Downloads aren't deleting temp files after conflicts (with another CDS).
 
@@ -30,12 +27,19 @@ Presentations
 Presentation Admin
 - Thumbnails not working... sometimes.
 
+Resolver
+- Event feed with file references that weren't on disk; these weren't cleaned up.
+
+**Fixed**
+
+CDS
+- "Disconnecting client with existing uid" listed lots of time in logs.
+- If cdsConfig.xml is corrupt, there's no web UI.
+- Award compare - arrays like team_ids doesn't work.
+
 Coach view
 - Only 1 instance shown in CDS at a time.
 - Caused CPU spike by hour 4 - related to websocket?
-
-Resolver
-- Event feed with file references that weren't on disk; these weren't cleaned up.
 
 Award Util
 - Remove group award names.
