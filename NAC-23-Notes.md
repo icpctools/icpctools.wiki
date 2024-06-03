@@ -1,4 +1,4 @@
-## Presentations:
+## Presentations
 
 * Tile scoreboard names cutoff.
 * CCS logos should use new API.
@@ -20,7 +20,7 @@
 * Admin default time 1 minute. (fixed)
 * Endless photo/logo download if size on CCS is wrong.
 
-## Resolver:
+## Resolver
 
 * Lists takes too long to 'start'. (fixed)
 * "Don't resolve until row" or equivalent.
