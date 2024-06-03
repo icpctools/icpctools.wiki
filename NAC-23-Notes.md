@@ -1,6 +1,6 @@
 Presentations:
 
-* Tile scoreboa rd names cutoff.
+* Tile scoreboard names cutoff.
 * CCS logos should use new API.
 * Multiscreen presentation admin was off.
 * Default presentation should be stored on disk.
