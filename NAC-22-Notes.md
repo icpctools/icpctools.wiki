@@ -11,7 +11,7 @@ Issues noted at NAC 22 - these may be crossed off here as fixed or issues are op
 * Ability to switch which contest a client is reading from.
 * Clients should send in if they're minimized.
 
-## Presentations:
+## Presentations
 
 * Need to redo CCS pres with new spec.
 * Commentary presentation - improved formatting, line wrapping.
