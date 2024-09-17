@@ -14,6 +14,7 @@ Onsite:
 
 Before each contest:
 - Problem (balloon) locations
+- Problem UIDs (if applicable)
 - Floor map
 
 Test before each contest:
