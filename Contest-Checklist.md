@@ -10,6 +10,7 @@ Before the event:
 Onsite:
 - Presentation photos
 - Team photos
+- Countdown statuses
 
 Before each contest:
 - Problem (balloon) locations
