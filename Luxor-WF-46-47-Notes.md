@@ -1,11 +1,11 @@
 ## CDS
-- [ ] Needs support for reloading backups/photos after a contest starts.
+- [x] Needs support for reloading backups/photos after a contest starts.
 - [ ] CDS invalid login errors are generic for security reasons, but maybe for usability we should differentiate between invalid user and password.
 - [ ] Need to improve how we clear caches, both CDS and tools clients. More automatic token changes.
 - [ ] A list of 'what's up, what's partially up', e.g. 'we expect backups but only 5 are there' or scan for working webcams.
 
 ## Floor map generator
-- [ ] Outputs empty state object, would be better not to save it.
+- [x] Outputs empty state object, would be better not to save it.
 - [ ] Would be nice to cross-compare with actual teams (e.g. auto-gen spares for teams that are removed).
 
 ## Resolver
