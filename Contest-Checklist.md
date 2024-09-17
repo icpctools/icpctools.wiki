@@ -20,4 +20,4 @@ Before each contest:
 Test before each contest:
 - Connection to CCS
 - No validation errors
-- Pres admin clients connected to correct contest
+- Use presentation admin or ansible to restart every client, and make sure they are all pointing to the correct contest
