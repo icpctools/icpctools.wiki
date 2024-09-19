@@ -15,9 +15,13 @@
 - [ ] Time for new ICPC font?
 - [ ] p100 sync startup issue - reload team id or add some random delays
 
+## Resolver
+- [ ] Increase memory
+
 ## Coach view
 - [ ] Add snapshots to admin?
 - [ ] Updated UI
 
-## Build
+## Build / Other
 - [ ] Node 20
+- [ ] ImageGenerator should resize team photos (again)
