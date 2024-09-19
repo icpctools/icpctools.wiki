@@ -14,9 +14,11 @@
 - [ ] Team detail - fix heap issues and add QR code support
 - [ ] Time for new ICPC font?
 - [ ] p100 sync startup issue - reload team id or add some random delays
+- [x] Increase memory
 
 ## Resolver
-- [ ] Increase memory
+- [x] Increase memory
+- [ ] Remove jury submissions from during the contest (to avoid log output)
 
 ## Coach view
 - [ ] Add snapshots to admin?
