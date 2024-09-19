@@ -3,6 +3,7 @@
 - Support for test starting at a given time during a contest, e.g. 2h in
 - Presentation 'Apply to all' with domains goes to everyone?
 - Changing the hash not working, plus it saves in temp but reads from contest folder
+- Copy DOMjudge's idea of marking the admin scoreboard with submissions that were solved during the freeze
 
 ## Admin
 - Option to clear cache when restarting clients
