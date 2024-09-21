@@ -19,6 +19,7 @@
 ## Resolver
 - [x] Increase memory
 - [ ] Remove jury submissions from during the contest (to avoid log output)
+- [ ] Support p everywhere, because Bill
 
 ## Coach view
 - [ ] Add snapshots to admin?
