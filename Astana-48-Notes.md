@@ -23,6 +23,7 @@
 ## Coach view
 - [ ] Add snapshots to admin?
 - [ ] Updated UI
+- [ ] Pending is still yellow
 
 ## Build / Other
 - [ ] Node 20
