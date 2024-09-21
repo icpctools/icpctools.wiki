@@ -26,4 +26,4 @@
 
 ## Build / Other
 - [ ] Node 20
-- [ ] ImageGenerator should resize team photos (again)
+- [x] ImageGenerator should resize team photos (again)
