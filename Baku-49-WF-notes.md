@@ -2,3 +2,4 @@
 - First to solve should use data file from git, allow logos from prior year teams.
 - p100 not getting feed/logo fast enough, should wait/retry.
 - CDS admin scoreboard isn't ordered.
+- Key stats presentation
