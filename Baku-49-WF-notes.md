@@ -12,14 +12,11 @@ Presentations:
 
 QR codes:
 
-Battery life:
+- Battery life:
 ^&037&^
-
-Defaults:
+- Defaults:
 ^&002&^
-
-Volume off:
+- Volume off:
 ^&03A&^
-
-Vibrate on:
+- Vibrate on:
 ^&039&^
