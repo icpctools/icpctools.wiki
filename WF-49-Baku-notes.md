@@ -1,6 +1,7 @@
 General:
 - p100 not getting feed/logo fast enough, should wait/retry.
 - CDS admin scoreboard isn't ordered.
+- Resolver client losing Tyrus websocket connection.
 
 Presentations:
 - Tile scoreboard problem cell flashing.
@@ -8,6 +9,7 @@ Presentations:
 - Judge Q: # of problems off screen.
 - Balloon presentation could use higher resolution. Balloon SVG requested.
 - First to solve should use data file from git, allow logos from prior year teams.
+- Resolver photo presentation: names narrowed too much, logos squished.
 - Request for key stats presentation.
 
 
