@@ -1,0 +1,2 @@
+- Balloon presentation could use higher resolution.
+- First to solve should use data file from git, allow logos from prior year teams.
