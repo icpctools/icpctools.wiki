@@ -8,7 +8,7 @@ Presentations:
 - Tile scoreboard teams too big while scrolling.
 - Judge Q: # of problems off screen.
 - Balloon presentation could use higher resolution. Balloon SVG requested.
-- First to solve should use data file from git, allow logos from prior year teams. [#1221]
+- First to solve should use data file from git, allow logos from prior year teams. [https://github.com/icpctools/icpctools/pull/1221]
 - Resolver photo presentation: names narrowed too much, logos squished.
 - Request for key stats presentation.
 
