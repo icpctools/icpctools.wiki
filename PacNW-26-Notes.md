@@ -1,0 +1,16 @@
+I've already opened up some issues, here are the rest of my notes which I'll turn into issues or PRs later:
+
+ICPC Tools
+- auto-contest pick didn't seem to work - but then we created multiple contests anyway
+- no app icons on Mac
+- resolver still slow loading runs - was 4s on Mac but ~60s on Windows
+- CDS view stripping of groups was incorrect
+
+Team view:
+- should show a bigger countdown before the contest
+- check privately signed certificates are ok, I had to use NODE_TLS_REJECT_UNAUTHORIZED=0
+- mobile: use short title, solved/penalty column could shrink to 3 letters
+- document container use a bit more, e.g. the full command line
+
+Ideas for later:
+- web-based balloon printer
