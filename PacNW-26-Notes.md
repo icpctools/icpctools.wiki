@@ -10,7 +10,7 @@ Team view:
 - [ ] should show a bigger countdown before the contest
 - [ ] check privately signed certificates are ok, I had to use NODE_TLS_REJECT_UNAUTHORIZED=0
 - [x] mobile: use short title, solved/penalty column could shrink to 3 letters (https://github.com/icpctools/team-view/pull/285)
-- [ ] document container use a bit more, e.g. the full command line
+- [x] document container use a bit more, e.g. the full command line (https://github.com/icpctools/team-view/pull/287)
 
 Ideas for later:
 - [ ] web-based balloon printer
