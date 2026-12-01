@@ -3,7 +3,7 @@ I've already opened up some issues, here are the rest of my notes which I'll tur
 ICPC Tools
 - [ ] auto-contest pick didn't seem to work - but then we created multiple contests anyway
 - [x] no app icons on Mac (#1421)
-- [ ] resolver still slow loading runs - was 4s on Mac but ~60s on Windows
+- [x] resolver still slow loading runs - was 4s on Mac but ~60s on Windows (#1428 improves this ~2x for many larger contests)
 - [ ] CDS view stripping of groups was incorrect
 
 Team view:
